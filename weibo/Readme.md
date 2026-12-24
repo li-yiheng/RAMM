@@ -1,1 +1,1 @@
-Weibo datasets
+Implementation of RAMM on the Weibo dataset.
